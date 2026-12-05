@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа: HTTP и GitHub Pages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Логотип" width="64" height="64">
+    <h1>Моя страница на GitHub Pages</h1>
+  </header>
+
+  <main>
+    <p>Эта страница опубликована бесплатно через GitHub Pages. Когда браузер открывает её, он отправляет несколько HTTP-запросов.</p>
+
+    <h2>Какие запросы видны во вкладке Network</h2>
+    <ol>
+      <li><strong>index.html</strong> — сам HTML-документ (тип document).</li>
+      <li><strong>style.css</strong> — файл стилей (тип stylesheet).</li>
+      <li><strong>logo.svg</strong> — картинка в шапке (тип image).</li>
+    </ol>
+
+    <p>У каждого запроса есть метод (GET), код ответа (200), размер и время загрузки.</p>
+  </main>
+
+  <footer>
+    <p>Лабораторная работа №2</p>
+  </footer>
+</body>
+</html>
